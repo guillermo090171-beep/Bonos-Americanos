@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-29T10:43:00.386055+00:00",
+  "treasury": {
+    "date": "2026-12-24",
+    "5": 4.86,
+    "10": 5.04,
+    "15": null
+  },
+  "indices": {},
+  "errors": [
+    "Tesoro: HTTP Error 403: Forbidden",
+    "S&P 500: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "Nasdaq Composite: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "Dow Jones: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "Russell 2000: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "IBEX 35: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "DAX: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "CAC 40: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "FTSE 100: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "Euro Stoxx 50: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "FTSE MIB: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "SMI: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden",
+    "AEX: Yahoo Finanzas: HTTP Error 403: Forbidden | Stooq: HTTP Error 403: Forbidden"
+  ],
+  "source_status": {
+    "treasury": "último dato válido conservado",
+    "S&P 500": "sin datos",
+    "Nasdaq Composite": "sin datos",
+    "Dow Jones": "sin datos",
+    "Russell 2000": "sin datos",
+    "IBEX 35": "sin datos",
+    "DAX": "sin datos",
+    "CAC 40": "sin datos",
+    "FTSE 100": "sin datos",
+    "Euro Stoxx 50": "sin datos",
+    "FTSE MIB": "sin datos",
+    "SMI": "sin datos",
+    "AEX": "sin datos"
+  }
+}
