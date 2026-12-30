@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-30T19:55:15.225807+00:00",
+  "updated": "2026-12-30T20:50:35.550167+00:00",
   "treasury": {
-    "date": "2026-12-29",
-    "5": 4.89,
-    "10": 5.07,
-    "20": 5.49
+    "date": "2026-12-30",
+    "5": 4.87,
+    "10": 5.06,
+    "20": 5.5
   },
   "indices": {
     "S&P 500": {
-      "ytd": 6.86,
+      "ytd": 7.12,
       "date": "2026-12-30",
-      "close": 7314.76,
+      "close": 7332.82,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^GSPC"
     },
     "Nasdaq Composite": {
-      "ytd": 6.0,
+      "ytd": 6.33,
       "date": "2026-12-30",
-      "close": 24637.11,
+      "close": 24714.04,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^IXIC"
     },
     "Dow Jones": {
-      "ytd": 3.86,
+      "ytd": 4.04,
       "date": "2026-12-30",
-      "close": 49917.47,
+      "close": 50006.83,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^DJI"
     },
     "Russell 2000": {
-      "ytd": 6.29,
+      "ytd": 6.44,
       "date": "2026-12-30",
-      "close": 2637.94,
+      "close": 2641.83,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^RUT"

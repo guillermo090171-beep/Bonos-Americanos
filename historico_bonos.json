@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-30T19:55:18.274970+00:00",
+  "updated": "2026-12-30T20:50:38.176504+00:00",
   "source": "U.S. Treasury Daily Treasury Par Yield Curve",
   "description": "Rendimientos oficiales de referencia. No representan precios de bonos individuales.",
   "latest": {
     "2": {
-      "date": "2026-12-29",
-      "ytm_reference": 4.85,
-      "change_bp": 0.0
+      "date": "2026-12-30",
+      "ytm_reference": 4.83,
+      "change_bp": -2.0
     },
     "5": {
-      "date": "2026-12-29",
-      "ytm_reference": 4.89,
-      "change_bp": 2.0
+      "date": "2026-12-30",
+      "ytm_reference": 4.87,
+      "change_bp": -2.0
     },
     "10": {
-      "date": "2026-12-29",
-      "ytm_reference": 5.07,
-      "change_bp": 3.0
+      "date": "2026-12-30",
+      "ytm_reference": 5.06,
+      "change_bp": -1.0
     },
     "20": {
-      "date": "2026-12-29",
-      "ytm_reference": 5.49,
-      "change_bp": 2.0
+      "date": "2026-12-30",
+      "ytm_reference": 5.5,
+      "change_bp": 1.0
     },
     "30": {
-      "date": "2026-12-29",
-      "ytm_reference": 5.46,
-      "change_bp": 2.0
+      "date": "2026-12-30",
+      "ytm_reference": 5.47,
+      "change_bp": 1.0
     }
   },
   "series": {
@@ -5034,6 +5034,10 @@
       {
         "date": "2026-12-29",
         "yield": 4.85
+      },
+      {
+        "date": "2026-12-30",
+        "yield": 4.83
       }
     ],
     "5": [
@@ -10040,6 +10044,10 @@
       {
         "date": "2026-12-29",
         "yield": 4.89
+      },
+      {
+        "date": "2026-12-30",
+        "yield": 4.87
       }
     ],
     "10": [
@@ -15046,6 +15054,10 @@
       {
         "date": "2026-12-29",
         "yield": 5.07
+      },
+      {
+        "date": "2026-12-30",
+        "yield": 5.06
       }
     ],
     "20": [
@@ -20052,6 +20064,10 @@
       {
         "date": "2026-12-29",
         "yield": 5.49
+      },
+      {
+        "date": "2026-12-30",
+        "yield": 5.5
       }
     ],
     "30": [
@@ -25058,6 +25074,10 @@
       {
         "date": "2026-12-29",
         "yield": 5.46
+      },
+      {
+        "date": "2026-12-30",
+        "yield": 5.47
       }
     ]
   },
