@@ -64,7 +64,7 @@ def run():
                        'change_bp': round((last['yield'] - prior['yield']) * 100, 1)
                        if last and prior else None}
     if not any(series.values()):
-                print("ERRORES DE DESCARGA:", errors, flush=True)
+        print("ERRORES DE DESCARGA:", errors, flush=True)
         raise RuntimeError('No hay datos oficiales ni histórico conservado')
     output = {'updated': dt.datetime.now(dt.timezone.utc).isoformat(),
               'description': 'Rendimientos par de referencia del Tesoro, no precios ni YTM de emisiones individuales',
