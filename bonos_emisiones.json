@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-30T16:53:51.160169+00:00",
+  "source": "TreasuryDirect TA_WS - auctioned securities",
+  "warning": "Los precios de subasta NO son precios actuales de negociación. Las YTM del mercado secundario no están disponibles.",
+  "securities": {
+    "2": {
+      "cusip": "91282CSC6",
+      "term": "2-Year",
+      "coupon_percent": 4.75,
+      "maturity_date": "2028-12-31",
+      "issue_date": "2026-12-31",
+      "auction_date": "2026-12-28",
+      "auction_price_per_100": 99.785216,
+      "auction_yield_percent": 4.864,
+      "secondary_price_per_100": null,
+      "secondary_ytm_percent": null,
+      "secondary_price_status": "Pendiente de fuente de mercado secundario"
+    },
+    "5": {
+      "cusip": "91282CSD4",
+      "term": "5-Year",
+      "coupon_percent": 4.875,
+      "maturity_date": "2031-12-31",
+      "issue_date": "2026-12-31",
+      "auction_date": "2026-12-28",
+      "auction_price_per_100": 99.942947,
+      "auction_yield_percent": 4.888,
+      "secondary_price_per_100": null,
+      "secondary_ytm_percent": null,
+      "secondary_price_status": "Pendiente de fuente de mercado secundario"
+    },
+    "10": {
+      "cusip": "91282CRX1",
+      "term": "10-Year",
+      "coupon_percent": 5.0,
+      "maturity_date": "2036-11-15",
+      "issue_date": "2026-11-16",
+      "auction_date": "2026-11-10",
+      "auction_price_per_100": 99.843952,
+      "auction_yield_percent": 5.02,
+      "secondary_price_per_100": null,
+      "secondary_ytm_percent": null,
+      "secondary_price_status": "Pendiente de fuente de mercado secundario"
+    },
+    "20": {
+      "cusip": "912810UZ9",
+      "term": "20-Year",
+      "coupon_percent": 5.375,
+      "maturity_date": "2046-11-15",
+      "issue_date": "2026-11-30",
+      "auction_date": "2026-11-18",
+      "auction_price_per_100": 98.981008,
+      "auction_yield_percent": 5.459,
+      "secondary_price_per_100": null,
+      "secondary_ytm_percent": null,
+      "secondary_price_status": "Pendiente de fuente de mercado secundario"
+    },
+    "30": {
+      "cusip": "912810UY2",
+      "term": "30-Year",
+      "coupon_percent": 5.375,
+      "maturity_date": "2056-11-15",
+      "issue_date": "2026-11-16",
+      "auction_date": "2026-11-12",
+      "auction_price_per_100": 99.028979,
+      "auction_yield_percent": 5.441,
+      "secondary_price_per_100": null,
+      "secondary_ytm_percent": null,
+      "secondary_price_status": "Pendiente de fuente de mercado secundario"
+    }
+  }
+}
