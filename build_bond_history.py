@@ -1,7 +1,12 @@
 """
 TreasuryMarket
-Historico de rendimientos del Tesoro estadounidense.
-Vencimientos: 2, 5, 10, 20 y 30 anos.
+Historico oficial de rendimientos del Tesoro de Estados Unidos.
+
+Vencimientos:
+2, 5, 10, 20 y 30 anos.
+
+Fuente:
+U.S. Department of the Treasury.
 """
 
 import csv
@@ -15,11 +20,11 @@ ROOT = pathlib.Path(__file__).resolve().parent
 OUTPUT = ROOT / "historico_bonos.json"
 
 MATURITIES = {
-    "2": "2 YR",
-    "5": "5 YR",
-    "10": "10 YR",
-    "20": "20 YR",
-    "30": "30 YR"
+    "2": "2 Yr",
+    "5": "5 Yr",
+    "10": "10 Yr",
+    "20": "20 Yr",
+    "30": "30 Yr"
 }
 
 TODAY = dt.datetime.now(dt.timezone.utc).date()
@@ -33,7 +38,7 @@ def download_csv(year):
         "?type=daily_treasury_yield_curve&_format=csv"
     )
 
-    print("DESCARGANDO:", url, flush=True)
+    print(f"Descargando historico del ano {year}", flush=True)
 
     request = urllib.request.Request(
         url,
@@ -46,20 +51,9 @@ def download_csv(year):
     with urllib.request.urlopen(request, timeout=40) as response:
         content = response.read().decode("utf-8-sig")
 
-    print("PRIMEROS CARACTERES:", repr(content[:250]), flush=True)
-
     reader = csv.DictReader(io.StringIO(content))
 
-    print("COLUMNAS:", reader.fieldnames, flush=True)
-
-    rows = list(reader)
-
-    print("FILAS:", len(rows), flush=True)
-
-    if rows:
-        print("PRIMERA FILA:", rows[0], flush=True)
-
-    return rows
+    return list(reader)
 
 
 def load_previous():
@@ -101,11 +95,14 @@ def run():
 
     for year in range(TODAY.year - 5, TODAY.year + 1):
 
-        print("\nPROCESANDO ANO:", year, flush=True)
-
         try:
 
             rows = download_csv(year)
+
+            print(
+                f"Ano {year}: {len(rows)} filas recibidas",
+                flush=True
+            )
 
             for row in rows:
 
