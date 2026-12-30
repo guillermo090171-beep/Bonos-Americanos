@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T09:11:03.818481+00:00",
+  "updated": "2026-12-30T09:55:03.018583+00:00",
   "treasury": {
-    "date": "2026-12-24",
-    "5": 4.86,
-    "10": 5.04,
-    "20": null
+    "date": "2026-12-29",
+    "5": 4.89,
+    "10": 5.07,
+    "20": 5.49
   },
   "indices": {
     "S&P 500": {
@@ -40,75 +40,73 @@
       "symbol": "^RUT"
     },
     "IBEX 35": {
-      "ytd": 13.02,
+      "ytd": 13.22,
       "date": "2026-12-30",
-      "close": 19561.0,
+      "close": 19595.7,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^IBEX"
     },
     "DAX": {
-      "ytd": 8.59,
+      "ytd": 8.73,
       "date": "2026-12-30",
-      "close": 26593.71,
+      "close": 26628.79,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "^GDAXI"
     },
     "CAC 40": {
-      "ytd": 3.15,
+      "ytd": 3.25,
       "date": "2026-12-30",
-      "close": 8406.01,
+      "close": 8414.47,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FCHI"
     },
     "FTSE 100": {
-      "ytd": 10.52,
+      "ytd": 10.58,
       "date": "2026-12-30",
-      "close": 10976.45,
+      "close": 10982.41,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FTSE"
     },
     "Euro Stoxx 50": {
-      "ytd": 8.92,
+      "ytd": 9.1,
       "date": "2026-12-30",
-      "close": 6313.14,
+      "close": 6323.45,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "^STOXX50E"
     },
     "FTSE MIB": {
-      "ytd": 15.02,
+      "ytd": 15.2,
       "date": "2026-12-30",
-      "close": 51697.12,
+      "close": 51776.64,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "FTSEMIB.MI"
     },
     "SMI": {
-      "ytd": 14.19,
+      "ytd": 14.26,
       "date": "2026-12-30",
-      "close": 15150.19,
+      "close": 15159.85,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "^SSMI"
     },
     "AEX": {
-      "ytd": 20.87,
+      "ytd": 20.99,
       "date": "2026-12-30",
-      "close": 1149.8,
+      "close": 1151.01,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^AEX"
     }
   },
-  "errors": [
-    "Tesoro: No hay observaciones válidas del Tesoro"
-  ],
+  "errors": [],
   "source_status": {
-    "treasury": "último dato válido conservado",
+    "treasury": "actualizado desde JSON oficial",
     "S&P 500": "actualizado desde Yahoo Finanzas",
     "Nasdaq Composite": "actualizado desde Yahoo Finanzas",
     "Dow Jones": "actualizado desde Yahoo Finanzas",
