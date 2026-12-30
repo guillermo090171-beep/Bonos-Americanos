@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:48:34.288320+00:00",
+  "updated": "2026-12-30T13:00:57.834658+00:00",
   "treasury": {
     "date": "2026-12-29",
     "5": 4.89,
@@ -40,41 +40,41 @@
       "symbol": "^RUT"
     },
     "IBEX 35": {
-      "ytd": 13.01,
+      "ytd": 12.94,
       "date": "2026-12-30",
-      "close": 19558.9,
+      "close": 19547.2,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^IBEX"
     },
     "DAX": {
-      "ytd": 8.51,
+      "ytd": 8.43,
       "date": "2026-12-30",
-      "close": 26574.81,
+      "close": 26554.9,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "^GDAXI"
     },
     "CAC 40": {
-      "ytd": 3.08,
+      "ytd": 3.01,
       "date": "2026-12-30",
-      "close": 8400.53,
+      "close": 8395.15,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FCHI"
     },
     "FTSE 100": {
-      "ytd": 10.37,
+      "ytd": 10.31,
       "date": "2026-12-30",
-      "close": 10961.08,
+      "close": 10955.36,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FTSE"
     },
     "Euro Stoxx 50": {
-      "ytd": 8.91,
+      "ytd": 8.82,
       "date": "2026-12-30",
-      "close": 6312.51,
+      "close": 6307.26,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "^STOXX50E"
@@ -82,23 +82,23 @@
     "FTSE MIB": {
       "ytd": 14.86,
       "date": "2026-12-30",
-      "close": 51625.1,
+      "close": 51625.67,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "FTSEMIB.MI"
     },
     "SMI": {
-      "ytd": 14.08,
+      "ytd": 13.98,
       "date": "2026-12-30",
-      "close": 15135.8,
+      "close": 15122.65,
       "base_date": "2025-12-30",
       "source": "Yahoo Finanzas",
       "symbol": "^SSMI"
     },
     "AEX": {
-      "ytd": 20.75,
+      "ytd": 20.63,
       "date": "2026-12-30",
-      "close": 1148.64,
+      "close": 1147.55,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^AEX"
