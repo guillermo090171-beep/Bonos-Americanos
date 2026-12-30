@@ -8,17 +8,27 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: treasury-market-datos-main
+  cancel-in-progress: false
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
     steps:
       - name: Obtener archivos
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Preparar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Sincronizar antes de generar datos
+        run: git pull --ff-only origin main
 
       - name: Actualizar datos financieros existentes
         run: python build_site.py
@@ -36,6 +46,7 @@ jobs:
           git add datos.json historico_bonos.json bonos_emisiones.json
           if ! git diff --cached --quiet; then
             git commit -m "Actualizar rentabilidades, historicos y emisiones"
-            git pull --rebase
-            git push
+            git push origin HEAD:main
+          else
+            echo "No hay cambios en los datos"
           fi
