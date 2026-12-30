@@ -1,0 +1,9 @@
+PRUEBA AISLADA FEDINVEST
+
+Sube diagnostico_fedinvest.py a la raiz del repositorio.
+Sube diagnostico-fedinvest.yml a .github/workflows/.
+En Actions, selecciona "Diagnostico FedInvest (solo lectura)" y pulsa Run workflow.
+Descarga el artefacto diagnostico-fedinvest y revisa diagnostico_fedinvest.json.
+No sustituye index.html, panel-bonos.html ni publicar.yml.
+
+ATENCION: que un CUSIP aparezca en la respuesta no demuestra que exista un precio actual utilizable. Hay que comprobar campos, fecha, tipo de precio, paginacion y permisos de reutilizacion. Si aparece false puede estar en otra pagina del conjunto de datos. Este diagnostico NO publica precios ni calcula YTM.
