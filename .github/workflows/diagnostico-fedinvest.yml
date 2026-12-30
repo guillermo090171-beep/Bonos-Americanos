@@ -1,0 +1,20 @@
+name: Diagnostico FedInvest (solo lectura)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Consultar FedInvest
+        run: python diagnostico_fedinvest.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnostico-fedinvest
+          path: diagnostico_fedinvest.json
