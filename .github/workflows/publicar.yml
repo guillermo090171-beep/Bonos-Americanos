@@ -14,21 +14,28 @@ jobs:
     steps:
       - name: Obtener archivos
         uses: actions/checkout@v4
+
       - name: Preparar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Actualizar datos financieros existentes
         run: python build_site.py
-      - name: Actualizar histórico de bonos
+
+      - name: Actualizar historico de bonos
         run: python build_bond_history.py
+
+      - name: Obtener datos oficiales de emisiones
+        run: python build_bond_issues.py
+
       - name: Guardar datos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos.json historico_bonos.json
+          git add datos.json historico_bonos.json bonos_emisiones.json
           if ! git diff --cached --quiet; then
-            git commit -m "Actualizar rentabilidades e histórico"
+            git commit -m "Actualizar rentabilidades, historicos y emisiones"
             git pull --rebase
             git push
           fi
