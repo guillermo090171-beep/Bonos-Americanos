@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:20:49.945767+00:00",
+  "updated": "2026-12-31T09:55:27.584677+00:00",
   "treasury": {
     "date": "2026-12-30",
     "5": 4.87,
@@ -40,9 +40,9 @@
       "symbol": "^RUT"
     },
     "IBEX 35": {
-      "ytd": 12.55,
+      "ytd": 12.45,
       "date": "2026-12-31",
-      "close": 19479.1,
+      "close": 19462.7,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^IBEX"
@@ -56,17 +56,17 @@
       "symbol": "^GDAXI"
     },
     "CAC 40": {
-      "ytd": 2.62,
+      "ytd": 2.44,
       "date": "2026-12-31",
-      "close": 8362.66,
+      "close": 8348.03,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FCHI"
     },
     "FTSE 100": {
-      "ytd": 10.57,
+      "ytd": 10.21,
       "date": "2026-12-31",
-      "close": 10981.12,
+      "close": 10944.94,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FTSE"
@@ -96,9 +96,9 @@
       "symbol": "^SSMI"
     },
     "AEX": {
-      "ytd": 20.5,
+      "ytd": 20.3,
       "date": "2026-12-31",
-      "close": 1146.3,
+      "close": 1144.39,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^AEX"
