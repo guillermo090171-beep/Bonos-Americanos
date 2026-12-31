@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:44:52.982475+00:00",
+  "updated": "2026-12-31T23:42:07.118216+00:00",
   "treasury": {
     "date": "2026-12-31",
     "5": 5.04,
@@ -40,9 +40,9 @@
       "symbol": "^RUT"
     },
     "IBEX 35": {
-      "ytd": 12.79,
-      "date": "2026-12-31",
-      "close": 19522.1,
+      "ytd": 13.06,
+      "date": "2026-12-30",
+      "close": 19568.1,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^IBEX"
@@ -56,9 +56,9 @@
       "symbol": "^GDAXI"
     },
     "CAC 40": {
-      "ytd": 2.8,
-      "date": "2026-12-31",
-      "close": 8377.92,
+      "ytd": 3.14,
+      "date": "2026-12-30",
+      "close": 8405.01,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^FCHI"
@@ -96,9 +96,9 @@
       "symbol": "^SSMI"
     },
     "AEX": {
-      "ytd": 20.56,
-      "date": "2026-12-31",
-      "close": 1146.85,
+      "ytd": 20.57,
+      "date": "2026-12-30",
+      "close": 1146.94,
       "base_date": "2025-12-31",
       "source": "Yahoo Finanzas",
       "symbol": "^AEX"
