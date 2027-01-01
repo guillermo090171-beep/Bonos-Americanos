@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:42:07.118216+00:00",
+  "updated": "2027-01-01T01:13:47.819117+00:00",
   "treasury": {
     "date": "2026-12-31",
     "5": 5.04,
@@ -104,20 +104,33 @@
       "symbol": "^AEX"
     }
   },
-  "errors": [],
+  "errors": [
+    "S&P 500: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Nasdaq Composite: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Dow Jones: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Russell 2000: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "IBEX 35: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "DAX: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "CAC 40: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "FTSE 100: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Euro Stoxx 50: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "FTSE MIB: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "SMI: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "AEX: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>"
+  ],
   "source_status": {
     "treasury": "actualizado desde JSON oficial",
-    "S&P 500": "actualizado desde Yahoo Finanzas",
-    "Nasdaq Composite": "actualizado desde Yahoo Finanzas",
-    "Dow Jones": "actualizado desde Yahoo Finanzas",
-    "Russell 2000": "actualizado desde Yahoo Finanzas",
-    "IBEX 35": "actualizado desde Yahoo Finanzas",
-    "DAX": "actualizado desde Yahoo Finanzas",
-    "CAC 40": "actualizado desde Yahoo Finanzas",
-    "FTSE 100": "actualizado desde Yahoo Finanzas",
-    "Euro Stoxx 50": "actualizado desde Yahoo Finanzas",
-    "FTSE MIB": "actualizado desde Yahoo Finanzas",
-    "SMI": "actualizado desde Yahoo Finanzas",
-    "AEX": "actualizado desde Yahoo Finanzas"
+    "S&P 500": "último dato válido conservado",
+    "Nasdaq Composite": "último dato válido conservado",
+    "Dow Jones": "último dato válido conservado",
+    "Russell 2000": "último dato válido conservado",
+    "IBEX 35": "último dato válido conservado",
+    "DAX": "último dato válido conservado",
+    "CAC 40": "último dato válido conservado",
+    "FTSE 100": "último dato válido conservado",
+    "Euro Stoxx 50": "último dato válido conservado",
+    "FTSE MIB": "último dato válido conservado",
+    "SMI": "último dato válido conservado",
+    "AEX": "último dato válido conservado"
   }
 }

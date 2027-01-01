@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:42:08.726229+00:00",
+  "updated": "2027-01-01T01:21:50.693210+00:00",
   "source": "U.S. Treasury Daily Treasury Par Yield Curve",
   "description": "Rendimientos oficiales de referencia. No representan precios de bonos individuales.",
   "latest": {
@@ -31,10 +31,6 @@
   },
   "series": {
     "2": [
-      {
-        "date": "2021-12-27",
-        "yield": 0.76
-      },
       {
         "date": "2021-12-28",
         "yield": 0.74
@@ -5046,10 +5042,6 @@
     ],
     "5": [
       {
-        "date": "2021-12-27",
-        "yield": 1.26
-      },
-      {
         "date": "2021-12-28",
         "yield": 1.27
       },
@@ -10059,10 +10051,6 @@
       }
     ],
     "10": [
-      {
-        "date": "2021-12-27",
-        "yield": 1.48
-      },
       {
         "date": "2021-12-28",
         "yield": 1.49
@@ -15074,10 +15062,6 @@
     ],
     "20": [
       {
-        "date": "2021-12-27",
-        "yield": 1.92
-      },
-      {
         "date": "2021-12-28",
         "yield": 1.94
       },
@@ -20088,10 +20072,6 @@
     ],
     "30": [
       {
-        "date": "2021-12-27",
-        "yield": 1.88
-      },
-      {
         "date": "2021-12-28",
         "yield": 1.9
       },
@@ -25101,5 +25081,7 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "2027: HTTPError: HTTP Error 404: Not Found"
+  ]
 }
