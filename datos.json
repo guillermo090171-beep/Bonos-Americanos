@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:48:14.530920+00:00",
+  "updated": "2027-01-01T12:59:22.052440+00:00",
   "treasury": {
     "date": "2026-12-31",
     "5": 5.04,
@@ -105,18 +105,18 @@
     }
   },
   "errors": [
-    "S&P 500: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "Nasdaq Composite: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "Dow Jones: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "Russell 2000: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "IBEX 35: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "DAX: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "CAC 40: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "FTSE 100: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "Euro Stoxx 50: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "FTSE MIB: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "SMI: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'",
-    "AEX: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: 'Date'"
+    "S&P 500: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Nasdaq Composite: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Dow Jones: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Russell 2000: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "IBEX 35: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "DAX: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "CAC 40: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "FTSE 100: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "Euro Stoxx 50: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "FTSE MIB: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "SMI: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>",
+    "AEX: Yahoo Finanzas: Histórico insuficiente para la rentabilidad anual | Stooq: <urlopen error timed out>"
   ],
   "source_status": {
     "treasury": "actualizado desde JSON oficial",
