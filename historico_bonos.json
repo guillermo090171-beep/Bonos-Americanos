@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:40:53.474921+00:00",
+  "updated": "2027-01-02T01:03:43.869312+00:00",
   "source": "U.S. Treasury Daily Treasury Par Yield Curve",
   "description": "Rendimientos oficiales de referencia. No representan precios de bonos individuales.",
   "latest": {
@@ -31,10 +31,6 @@
   },
   "series": {
     "2": [
-      {
-        "date": "2021-12-28",
-        "yield": 0.74
-      },
       {
         "date": "2021-12-29",
         "yield": 0.75
@@ -5042,10 +5038,6 @@
     ],
     "5": [
       {
-        "date": "2021-12-28",
-        "yield": 1.27
-      },
-      {
         "date": "2021-12-29",
         "yield": 1.29
       },
@@ -10051,10 +10043,6 @@
       }
     ],
     "10": [
-      {
-        "date": "2021-12-28",
-        "yield": 1.49
-      },
       {
         "date": "2021-12-29",
         "yield": 1.55
@@ -15062,10 +15050,6 @@
     ],
     "20": [
       {
-        "date": "2021-12-28",
-        "yield": 1.94
-      },
-      {
         "date": "2021-12-29",
         "yield": 2.0
       },
@@ -20071,10 +20055,6 @@
       }
     ],
     "30": [
-      {
-        "date": "2021-12-28",
-        "yield": 1.9
-      },
       {
         "date": "2021-12-29",
         "yield": 1.96
